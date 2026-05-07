@@ -1,0 +1,3 @@
+Bonjour ! merci d'avoir acqui le logiciel MilSim de chez IlyDev !
+
+Ceci est l'étape Une, un premier test en local avant le changement dans une autre version, hebergée
